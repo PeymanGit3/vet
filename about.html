@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawCare - About Us</title>
+    <link rel="stylesheet" href="vet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css" />
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text"><a href="index.html">PawCare</a></span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Open Menu">&#9776;</button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-user-doctor"></i> <span data-i18n="nav_services">Services</span></a></li>
+                    <li><a href="shop.html"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="nav_shop">Shop</span></a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-square-phone"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+                    <li id="nav-login-li"><a href="login.html" data-i18n="nav_login">Log in</a></li>
+                    <li id="nav-login-li"><a href="register.html" class="btn btn-primary" data-i18n="nav_signup">Sign up</a></li>
+                    <li class="lang-dropdown">
+                        <button class="lang-current" id="langToggle">🌐 EN ▾</button>
+                        <ul class="lang-menu" id="langMenu">
+                            <li><button class="lang-option" data-lang="en">🇬🇧 English</button></li>
+                            <li><button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button></li>
+                            <li><button class="lang-option" data-lang="ge">🇬🇪 ქართული</button></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="section-tag" data-i18n="about_tag">Who Are We?</p>
+                <h1 data-i18n="about_title">About Us</h1>
+                <p data-i18n="about_subtitle">Since 2012, we have loved animals and dedicated ourselves to their health.</p>
+            </div>
+        </section>
+
+        <section class="about-story section-pad">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-visual">
+                        <div class="about-img-box">
+                            <div class="carousel">
+                                <div class="carousel-track">
+                                    <div class="carousel-slide active">
+                                        <img src="img/img1.jpeg">
+                                    </div>
+                                    <div class="carousel-slide">
+                                        <img src="img/img2.jpeg">
+                                    </div>
+                                    <div class="carousel-slide">
+                                        <img src="img/img3.jpeg">
+                                    </div>
+                                    <div class="carousel-slide">
+                                        <img src="img/img4.jpeg">
+                                    </div>
+                                </div>
+                                <div class="carousel-dots">
+                                    <span class="cdot active"></span>
+                                    <span class="cdot"></span>
+                                    <span class="cdot"></span>
+                                    <span class="cdot"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <p class="section-tag" data-i18n="about_story_tag">Our Story</p>
+                        <h2 data-i18n="about_story_title">With Love and Science <span class="accent">We Are Together</span></h2>
+                        <p data-i18n="about_story_p1">PawCare Veterinary Clinic was founded in 2012 by Dr. Alexander Harris. Since its inception, our primary goal has been to provide reliable, scientific, and compassionate veterinary services to pet owners.</p>
+                        <p data-i18n="about_story_p2">With our team growing over the years, we provide comprehensive health services for animals of all ages and types. With our modern equipment and continuously improving veterinary staff, we remain the preferred clinic in London.</p>
+                        <div class="about-values">
+                            <div class="value-item">
+                                <span class="value-icon"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                                <div>
+                                    <strong data-i18n="about_val1_title">Compassion</strong>
+                                    <p data-i18n="about_val1_desc">We treat every animal with love.</p>
+                                </div>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon"><i class="fa-solid fa-microscope"></i></span>
+                                <div>
+                                    <strong data-i18n="about_val2_title">Science</strong>
+                                    <p data-i18n="about_val2_desc">Service with up-to-date medical information.</p>
+                                </div>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-icon"><i class="fa-solid fa-handshake"></i></span>
+                                <div>
+                                    <strong data-i18n="about_val3_title">Trust</strong>
+                                    <p data-i18n="about_val3_desc">Transparent and honest communication.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag" data-i18n="team_tag">Our Expert Team</p>
+                    <h2 data-i18n="team_title">Meet <span class="accent">Our Team</span></h2>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-avatar">AH</div>
+                        <h3>Dr. Alexander Harris</h3>
+                        <p class="team-title" data-i18n="team1_role">Founder Veterinarian</p>
+                        <p data-i18n="team1_desc">15 years of experience, specialist in small animal surgery</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">ZK</div>
+                        <h3>Dr. Zoe Kennedy</h3>
+                        <p class="team-title" data-i18n="team2_role">Internal Medicine Specialist</p>
+                        <p data-i18n="team2_desc">Specialist in internal diseases and cardiology</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">BW</div>
+                        <h3>Dr. Benjamin Wright</h3>
+                        <p class="team-title" data-i18n="team3_role">Radiology Specialist</p>
+                        <p data-i18n="team3_desc">Specialist in ultrasound and X-ray imaging</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">ND</div>
+                        <h3>Dr. Natalie Davis</h3>
+                        <p class="team-title" data-i18n="team4_role">Dermatology Specialist</p>
+                        <p data-i18n="team4_desc">Specialist in skin diseases and allergies</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="timeline-section section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag" data-i18n="timeline_tag">Our Growth</p>
+                    <h2 data-i18n="timeline_title">How We <span class="accent">Grew Over the Years</span></h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2012</span>
+                            <h3 data-i18n="tl1_title">Foundation</h3>
+                            <p data-i18n="tl1_desc">PawCare Veterinary Clinic opened its doors. In the first year, we served more than 100 animals.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2015</span>
+                            <h3 data-i18n="tl2_title">Expansion</h3>
+                            <p data-i18n="tl2_desc">New laboratory equipment and an X-ray unit were added, expanding the scope of our services.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2018</span>
+                            <h3 data-i18n="tl3_title">Emergency Service</h3>
+                            <p data-i18n="tl3_desc">24/7 emergency veterinary service was launched, providing uninterrupted support to patients.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2023</span>
+                            <h3 data-i18n="tl4_title">Modern Facility</h3>
+                            <p data-i18n="tl4_desc">We moved to a new building, opening an ultramodern operating room and intensive care unit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text"><a href="index.html">PawCare</a></span>
+                <p data-i18n="footer_brand">The best care for your pets.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_pages">Pages</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4 data-i18n="footer_contact">Contact</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 14 Baker Street, London, UK</p>
+                <p><i class="fa-solid fa-phone"></i> +44 20 1234 5678</p>
+                <p><i class="fa-solid fa-envelope"></i> info@pawcare.co.uk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">&copy; 2025 PawCare Veterinary Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

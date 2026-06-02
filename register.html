@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawCare – Sign Up</title>
+    <link rel="stylesheet" href="vet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css" />
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text"><a href="index.html">PawCare</a></span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Open Menu">&#9776;</button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-user-doctor"></i> <span data-i18n="nav_services">Services</span></a></li>
+                    <li><a href="shop.html"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="nav_shop">Shop</span></a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-square-phone"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+                    <li><a href="login.html" data-i18n="nav_login">Log In</a></li>
+                    <li class="lang-dropdown">
+                        <button class="lang-current" id="langToggle">🌐 EN ▾</button>
+                        <ul class="lang-menu" id="langMenu">
+                            <li><button class="lang-option" data-lang="en">🇬🇧 English</button></li>
+                            <li><button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button></li>
+                            <li><button class="lang-option" data-lang="ge">🇬🇪 ქართული</button></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="auth-wrapper">
+            <div class="auth-card">
+
+                <div class="auth-logo">
+                    <span class="logo-icon">🐾</span>
+                    <span class="logo-text">PawCare</span>
+                </div>
+
+                <h1 class="auth-title" data-i18n="register_title">Create an Account</h1>
+                <p class="auth-subtitle" data-i18n="register_subtitle">Get started with the best care for your pets <span class="accent">right now.</span></p>
+
+                <form id="registerForm">
+
+                    <div class="form-group">
+                        <label for="full_name" data-i18n="form_fullname">Full Name *</label>
+                        <input
+                            type="text"
+                            id="full_name"
+                            name="full_name"
+                            placeholder="Emily Johnson"
+                            autocomplete="name"
+                            required
+                        >
+                        <span class="form-error" id="full_nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-i18n="form_email">Email *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            autocomplete="email"
+                            required
+                        >
+                        <span class="form-error" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone"><span data-i18n="form_phone">Phone</span> <span class="phone-label" data-i18n="register_optional">(optional)</span></label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="07911123456"
+                            autocomplete="tel"
+                        >
+                        <span class="form-error" id="phoneError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" data-i18n="login_password">Password *</label>
+                        <div class="pass-wrap">
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="At least 8 characters"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+                            <button type="button" class="pass-toggle" data-target="password" aria-label="Show password">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                        <span class="form-error" id="passwordError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password2" data-i18n="register_confirm_pass">Confirm Password *</label>
+                        <div class="pass-wrap">
+                            <input
+                                type="password"
+                                id="password2"
+                                name="password2"
+                                placeholder="Re-enter your password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+                            <button type="button" class="pass-toggle" data-target="password2" aria-label="Show password">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                        <span class="form-error" id="password2Error"></span>
+                    </div>
+
+                    <div class="form-group checkbox-group" style="margin-top:4px;">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <span class="checkmark"></span>
+                            <span data-i18n="register_consent">I have read and agree to the <a href="#">Privacy Policy</a> and <a href="#">Terms of Use</a>. *</span>
+                        </label>
+                        <span class="form-error" id="consentError"></span>
+                    </div>
+
+                    <div style="margin-top: 8px;">
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                            <i class="fa-solid fa-user-plus"></i>
+                            <span class="btn-text" data-i18n="register_btn">Sign Up</span>
+                            <span class="btn-spinner" style="display:none;">⏳</span>
+                        </button>
+                    </div>
+
+                </form>
+
+                <div class="auth-divider"></div>
+
+                <p class="auth-switch">
+                    <span data-i18n="register_switch">Already have an account?</span> <a href="login.html" data-i18n="nav_login">Log In →</a>
+                </p>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">&copy; 2025 PawCare Veterinary Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

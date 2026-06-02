@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawCare Veterinary Clinic - Home</title>
+    <link rel="stylesheet" href="vet.css">
+    <link rel="stylesheet" href="css/all.min.css" />
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text"><a href="index.html">PawCare</a></span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Open Menu">&#9776;</button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-user-doctor"></i> <span data-i18n="nav_services">Services</span></a></li>
+                    <li><a href="shop.html"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="nav_shop">Shop</span></a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-square-phone"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+                    <li><a href="login.html" data-i18n="nav_login">Log in</a></li>
+                    <li><a href="register.html" class="btn btn-primary" style="padding:8px 20px;" color="#ffffff" data-i18n="nav_signup">Sign up</a></li>
+                    <li class="lang-dropdown">
+                        <button class="lang-current" id="langToggle">🌐 EN ▾</button>
+                        <ul class="lang-menu" id="langMenu">
+                            <li><button class="lang-option" data-lang="en">🇬🇧 English</button></li>
+                            <li><button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button></li>
+                            <li><button class="lang-option" data-lang="ge">🇬🇪 ქართული</button></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-tag" data-i18n="hero_tag">Reliable Veterinary Clinic</p>
+<h1 data-i18n-before="hero_before"><span id="hero-before">YOUR PET'S</span><br><span class="accent" id="typing-word">HEALTH</span><br><span id="hero-after">OUR PRIORITY</span></h1>
+
+                <p class="hero-desc" data-i18n="hero_desc">With our experienced veterinarians and modern equipment, we offer the best care for your beloved pets.</p>
+                <div class="hero-btns">
+                    <a href="contact.html" class="btn btn-primary" data-i18n="hero_btn1">Book Appointment</a>
+                    <a href="services.html" class="btn btn-outline" data-i18n="hero_btn2">Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card floating">
+                    <div class="hero-card-icon"><i class="fa-solid fa-shield-dog"></i></div>
+                    <div>
+                        <strong>500+</strong>
+                        <span data-i18n="hero_card1">Happy Patients</span>
+                    </div>
+                </div>
+                <div class="hero-circle">
+                    <div class="circle-inner">
+                        <span class="big-icon"><i class="fa-regular fa-hospital"></i></span>
+                    </div>
+                </div>
+                <div class="hero-card floating delay-1">
+                    <div class="hero-card-icon"><i class="fa-solid fa-ranking-star"></i></div>
+                    <div>
+                        <strong>4.9</strong>
+                        <span data-i18n="hero_card2">Customer Rating</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-num">12+</span>
+                <span class="stat-label" data-i18n="stat1">Years of Experience</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">8</span>
+                <span class="stat-label" data-i18n="stat2">Expert Veterinarians</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">500+</span>
+                <span class="stat-label" data-i18n="stat3">Happy Patients</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">24/7</span>
+                <span class="stat-label" data-i18n="stat4">Emergency Service</span>
+            </div>
+        </section>
+
+        <section class="services-preview section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag" data-i18n="home_svc_tag">What We Offer</p>
+                    <h2 data-i18n="home_svc_title">Main <span class="accent">Services</span></h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                        <h3 data-i18n="svc1_title">General Examination</h3>
+                        <p data-i18n="svc1_desc">We keep your pets healthy with comprehensive health checks and routine examinations.</p>
+                        <a href="services.html" class="card-link" data-i18n="details">Details →</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-syringe"></i></div>
+                        <h3 data-i18n="svc2_title">Vaccination</h3>
+                        <p data-i18n="svc2_desc">We apply timely and accurate vaccination programs to protect against diseases.</p>
+                        <a href="services.html" class="card-link" data-i18n="details">Details →</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-microscope"></i></div>
+                        <h3 data-i18n="svc3_title">Laboratory</h3>
+                        <p data-i18n="svc3_desc">We provide fast and reliable diagnostic services with our modern lab equipment.</p>
+                        <a href="services.html" class="card-link" data-i18n="details">Details →</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-bath"></i></div>
+                        <h3 data-i18n="svc4_title">Grooming</h3>
+                        <p data-i18n="svc4_desc">With our professional grooming services, your pets always look clean and well-groomed.</p>
+                        <a href="services.html" class="card-link" data-i18n="details">Details →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2 data-i18n="cta_title">Emergency?</h2>
+                <p data-i18n="cta_desc">Call us immediately for our 24/7 emergency veterinary service.</p>
+                <a href="tel:+442012345678" class="btn btn-white pulse"><i class="fa-solid fa-phone"></i> +44 20 1234 5678</a>
+            </div>
+        </section>
+
+        <section class="testimonials section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag" data-i18n="testi_tag">What Our Clients Say</p>
+                    <h2 data-i18n="testi_title">Happy <span class="accent">Families</span></h2>
+                </div>
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <p data-i18n="testi1_text">"The PawCare team took excellent care of my dog. Thank you for their warm and professional approach!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EJ</div>
+                            <div>
+                                <strong>Emily Johnson</strong>
+                                <span data-i18n="testi1_role">Golden Retriever Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p data-i18n="testi2_text">"My cat recovered perfectly after the surgery. The doctors' care and the cleanliness of the clinic were very impressive."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MB</div>
+                            <div>
+                                <strong>Michael Brown</strong>
+                                <span data-i18n="testi2_role">Cat Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p data-i18n="testi3_text">"They provided prompt assistance, even in an emergency. 24/7 service is truly important. I highly recommend them."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SD</div>
+                            <div>
+                                <strong>Sarah Davis</strong>
+                                <span data-i18n="testi3_role">Rabbit Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text"><a href="index.html">PawCare</a></span>
+                <p data-i18n="footer_brand">The best care for your pets.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_pages">Pages</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4 data-i18n="footer_contact">Contact</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 14 Baker Street, London, UK</p>
+                <p><i class="fa-solid fa-phone"></i> +44 20 1234 5678</p>
+                <p><i class="fa-solid fa-envelope"></i> info@pawcare.co.uk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">&copy; 2025 PawCare Veterinary Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

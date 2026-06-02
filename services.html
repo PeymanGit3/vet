@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawCare - Services</title>
+    <link rel="stylesheet" href="vet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css" />
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <div class="logo">
+            <span class="logo-icon">🐾</span>
+            <span class="logo-text"><a href="index.html">PawCare</a></span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Open Menu">&#9776;</button>
+        <nav class="main-nav" id="mainNav">
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="services.html" class="active"><i class="fa-solid fa-user-doctor"></i> <span data-i18n="nav_services">Services</span></a></li>
+                <li><a href="shop.html"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="nav_shop">Shop</span></a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-square-phone"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+                <li><a href="login.html" data-i18n="nav_login">Log in</a></li>
+                <li><a href="register.html" class="btn btn-primary" style="padding:8px 20px;" data-i18n="nav_signup">Sign up</a></li>
+                <li class="lang-dropdown">
+                    <button class="lang-current" id="langToggle">🌐 EN ▾</button>
+                    <ul class="lang-menu" id="langMenu">
+                        <li><button class="lang-option" data-lang="en">🇬🇧 English</button></li>
+                        <li><button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button></li>
+                        <li><button class="lang-option" data-lang="ge">🇬🇪 ქართული</button></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="section-tag" data-i18n="services_tag">What We Offer</p>
+                <h1 data-i18n="services_title">Our Services</h1>
+                <p data-i18n="services_subtitle">We provide comprehensive veterinary services for the health of your beloved pets.</p>
+            </div>
+        </section>
+
+        <section class="services-full section-pad">
+            <div class="container">
+
+                <div class="service-detail-card" id="service-muayene">
+                    <div class="service-detail-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                    <div class="service-detail-body">
+                        <h2 data-i18n="sd1_title">General Examination & Health Check</h2>
+                        <p data-i18n="sd1_desc">We conduct comprehensive physical examinations to assess your pet's overall health. Vital signs such as weight, heart rate, respiratory rate and body temperature are regularly monitored.</p>
+                        <ul class="service-list">
+                            <li data-i18n="sd1_li1">Annual health check-ups</li>
+                            <li data-i18n="sd1_li2">Dental examination</li>
+                            <li data-i18n="sd1_li3">Eye and ear check</li>
+                            <li data-i18n="sd1_li4">Nutrition counseling</li>
+                        </ul>
+                        <div class="service-price" data-i18n="sd1_price">Examination Fee: <strong>Starting from £50</strong></div>
+                    </div>
+                </div>
+
+                <div class="service-detail-card reverse">
+                    <div class="service-detail-icon"><i class="fa-solid fa-syringe"></i></div>
+                    <div class="service-detail-body">
+                        <h2 data-i18n="sd2_title">Vaccination & Parasite Control</h2>
+                        <p data-i18n="sd2_desc">We protect your pets from many dangerous diseases with vaccination programs that form the basis of preventive medicine. We create and follow a personalized vaccination schedule.</p>
+                        <ul class="service-list">
+                            <li data-i18n="sd2_li1">Multiple vaccine applications</li>
+                            <li data-i18n="sd2_li2">Rabies vaccine</li>
+                            <li data-i18n="sd2_li3">Internal and external parasite treatment</li>
+                            <li data-i18n="sd2_li4">Vaccination card issuance</li>
+                        </ul>
+                        <div class="service-price" data-i18n="sd2_price">Vaccine Prices: <strong>Starting from £30</strong></div>
+                    </div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-detail-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <div class="service-detail-body">
+                        <h2 data-i18n="sd3_title">Laboratory & Diagnostics</h2>
+                        <p data-i18n="sd3_desc">We perform blood, urine and stool analyses in our fully equipped laboratory to detect diseases early. Results are usually ready the same day.</p>
+                        <ul class="service-list">
+                            <li data-i18n="sd3_li1">Complete blood count (CBC)</li>
+                            <li data-i18n="sd3_li2">Biochemistry panel</li>
+                            <li data-i18n="sd3_li3">Urinalysis</li>
+                            <li data-i18n="sd3_li4">X-ray and ultrasound</li>
+                        </ul>
+                        <div class="service-price" data-i18n="sd3_price">Laboratory: <strong>Priced according to analysis type</strong></div>
+                    </div>
+                </div>
+
+                <div class="service-detail-card reverse">
+                    <div class="service-detail-icon">⚕️</div>
+                    <div class="service-detail-body">
+                        <h2 data-i18n="sd4_title">Surgical Operations</h2>
+                        <p data-i18n="sd4_desc">We perform general and specialized surgical operations in our modern operating rooms. We provide a safe surgical experience accompanied by an anesthesia specialist.</p>
+                        <ul class="service-list">
+                            <li data-i18n="sd4_li1">Sterilization operations</li>
+                            <li data-i18n="sd4_li2">Orthopedic surgery</li>
+                            <li data-i18n="sd4_li3">Soft tissue surgery</li>
+                            <li data-i18n="sd4_li4">Eye operations</li>
+                        </ul>
+                        <div class="service-price" data-i18n="sd4_price">Surgery: <strong>Priced according to operation type</strong></div>
+                    </div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-detail-icon"><i class="fa-solid fa-bath"></i></div>
+                    <div class="service-detail-body">
+                        <h2 data-i18n="sd5_title">Grooming & Care</h2>
+                        <p data-i18n="sd5_desc">Our professional groomers keep your pets looking clean and well-groomed at all times by washing, brushing and trimming their nails.</p>
+                        <ul class="service-list">
+                            <li data-i18n="sd5_li1">Washing and drying</li>
+                            <li data-i18n="sd5_li2">Hair trimming and styling</li>
+                            <li data-i18n="sd5_li3">Nail trimming</li>
+                            <li data-i18n="sd5_li4">Ear cleaning</li>
+                        </ul>
+                        <div class="service-price" data-i18n="sd5_price">Grooming: <strong>Starting from £70</strong></div>
+                    </div>
+                </div>
+
+                <div class="service-detail-card reverse">
+                    <div class="service-detail-icon">🚨</div>
+                    <div class="service-detail-body">
+                        <h2 data-i18n="sd6_title">24/7 Emergency Service</h2>
+                        <p data-i18n="sd6_desc">We are by your pets' side with our 24/7 emergency veterinary service for unexpected health problems. Do not waste time in emergencies — call us immediately.</p>
+                        <ul class="service-list">
+                            <li data-i18n="sd6_li1">Immediate intervention</li>
+                            <li data-i18n="sd6_li2">Intensive care unit</li>
+                            <li data-i18n="sd6_li3">Night duty</li>
+                            <li data-i18n="sd6_li4">Ambulance service</li>
+                        </ul>
+                        <div class="service-price" data-i18n="sd6_price">Emergency: <strong>+44 20 1234 5678</strong></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text"><a href="index.html">PawCare</a></span>
+                <p data-i18n="footer_brand">The best care for your pets.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_pages">Pages</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4 data-i18n="footer_contact">Contact</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 14 Baker Street, London, UK</p>
+                <p><i class="fa-solid fa-phone"></i> +44 20 1234 5678</p>
+                <p><i class="fa-solid fa-envelope"></i> info@pawcare.co.uk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">&copy; 2025 PawCare Veterinary Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

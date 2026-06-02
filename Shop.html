@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawCare - Shop</title>
+    <link rel="stylesheet" href="vet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css" />
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <div class="logo">
+            <span class="logo-icon">🐾</span>
+            <span class="logo-text"><a href="index.html">PawCare</a></span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Open Menu">&#9776;</button>
+        <nav class="main-nav" id="mainNav">
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="services.html"><i class="fa-solid fa-user-doctor"></i> <span data-i18n="nav_services">Services</span></a></li>
+                <li><a href="shop.html" class="active"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="nav_shop">Shop</span></a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-square-phone"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+                <li><a href="login.html" data-i18n="nav_login">Log in</a></li>
+                <li><a href="register.html" class="btn btn-primary" style="padding:8px 20px;" data-i18n="nav_signup">Sign up</a></li>
+                <li class="lang-dropdown">
+                    <button class="lang-current" id="langToggle">🌐 EN ▾</button>
+                    <ul class="lang-menu" id="langMenu">
+                        <li><button class="lang-option" data-lang="en">🇬🇧 English</button></li>
+                        <li><button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button></li>
+                        <li><button class="lang-option" data-lang="ge">🇬🇪 ქართული</button></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="section-tag" data-i18n="shop_tag">Pet Market</p>
+            <h1 data-i18n="shop_title">Shop</h1>
+            <p data-i18n="shop_subtitle">The highest quality products for your beloved pets.</p>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+
+            <div class="shop-filter">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button>
+                <button class="filter-btn" data-filter="food" data-i18n="filter_food">Food</button>
+                <button class="filter-btn" data-filter="accessory" data-i18n="filter_accessory">Accessory</button>
+                <button class="filter-btn" data-filter="toy" data-i18n="filter_toy">Toy</button>
+                <button class="filter-btn" data-filter="health" data-i18n="filter_health">Health</button>
+            </div>
+
+            <div class="shop-grid">
+
+                <div class="product-card" data-category="food">
+                    <div class="product-img"><img src="img/mama1.jpg" alt="Premium Dog Food"></div>
+                    <span class="product-category" data-i18n="filter_food">food</span>
+                    <div class="product-name" data-i18n="prod1_name">Premium Dog Food</div>
+                    <div class="product-desc" data-i18n="prod1_desc">Balanced nutrition for adult dogs.</div>
+                    <div class="product-footer">
+                        <span class="product-price">250.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="food">
+                    <div class="product-img"><img src="img/mama2.jpg" alt="Premium Cat Food"></div>
+                    <span class="product-category" data-i18n="filter_food">food</span>
+                    <div class="product-name" data-i18n="prod2_name">Premium Cat Food</div>
+                    <div class="product-desc" data-i18n="prod2_desc">Special formula for adult cats.</div>
+                    <div class="product-footer">
+                        <span class="product-price">200.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="food">
+                    <div class="product-img"><img src="img/mama3.jpg" alt="Puppy Food"></div>
+                    <span class="product-category" data-i18n="filter_food">food</span>
+                    <div class="product-name" data-i18n="prod3_name">Puppy Food</div>
+                    <div class="product-desc" data-i18n="prod3_desc">Special formula for puppies.</div>
+                    <div class="product-footer">
+                        <span class="product-price">220.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="food">
+                    <div class="product-img"><img src="img/mama4.jpg" alt="Kitten Food"></div>
+                    <span class="product-category" data-i18n="filter_food">food</span>
+                    <div class="product-name" data-i18n="prod4_name">Kitten Food</div>
+                    <div class="product-desc" data-i18n="prod4_desc">Special formula for kittens.</div>
+                    <div class="product-footer">
+                        <span class="product-price">180.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessory">
+                    <div class="product-img"><img src="img/tasma.jpg" alt="Leather Dog Leash"></div>
+                    <span class="product-category" data-i18n="filter_accessory">accessory</span>
+                    <div class="product-name" data-i18n="prod5_name">Leather Dog Leash</div>
+                    <div class="product-desc" data-i18n="prod5_desc">Durable genuine leather leash.</div>
+                    <div class="product-footer">
+                        <span class="product-price">150.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessory">
+                    <div class="product-img"><img src="img/kedi.jpg" alt="Cat Collar"></div>
+                    <span class="product-category" data-i18n="filter_accessory">accessory</span>
+                    <div class="product-name" data-i18n="prod6_name">Cat Collar</div>
+                    <div class="product-desc" data-i18n="prod6_desc">Soft and lightweight cat collar.</div>
+                    <div class="product-footer">
+                        <span class="product-price">80.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="toy">
+                    <div class="product-img"><img src="img/oyuncak.jpg" alt="Dog Ball"></div>
+                    <span class="product-category" data-i18n="filter_toy">toy</span>
+                    <div class="product-name" data-i18n="prod7_name">Dog Play Ball</div>
+                    <div class="product-desc" data-i18n="prod7_desc">Durable rubber play ball.</div>
+                    <div class="product-footer">
+                        <span class="product-price">60.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessory">
+                    <div class="product-img"><img src="img/tahta2.jpg" alt="Cat Scratching Board"></div>
+                    <span class="product-category" data-i18n="filter_accessory">accessory</span>
+                    <div class="product-name" data-i18n="prod8_name">Cat Scratching Board</div>
+                    <div class="product-desc" data-i18n="prod8_desc">Sisal-covered scratching board.</div>
+                    <div class="product-footer">
+                        <span class="product-price">120.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessory">
+                    <div class="product-img"><img src="img/canta.jpg" alt="Pet Carrier Bag"></div>
+                    <span class="product-category" data-i18n="filter_accessory">accessory</span>
+                    <div class="product-name" data-i18n="prod9_name">Pet Carrier Bag</div>
+                    <div class="product-desc" data-i18n="prod9_desc">Ventilated carrier bag.</div>
+                    <div class="product-footer">
+                        <span class="product-price">350.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="health">
+                    <div class="product-img"><img src="img/vitamin..jpg" alt="Vitamin Supplement"></div>
+                    <span class="product-category" data-i18n="filter_health">health</span>
+                    <div class="product-name" data-i18n="prod10_name">Vitamin Supplement</div>
+                    <div class="product-desc" data-i18n="prod10_desc">Vitamins for all pets.</div>
+                    <div class="product-footer">
+                        <span class="product-price">90.00 $</span>
+                        <a href="login.html" class="btn-buy"><i class="fa-solid fa-right-to-bracket"></i> <span data-i18n="nav_login">Log In</span></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="logo-icon">🐾</span>
+            <span class="logo-text"><a href="index.html">PawCare</a></span>
+            <p data-i18n="footer_brand">The best care for your pets.</p>
+        </div>
+        <div class="footer-links">
+            <h4 data-i18n="footer_pages">Pages</h4>
+            <ul>
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4 data-i18n="footer_contact">Contact</h4>
+            <p><i class="fa-solid fa-location-dot"></i> 14 Baker Street, London, UK</p>
+            <p><i class="fa-solid fa-phone"></i> +44 20 1234 5678</p>
+            <p><i class="fa-solid fa-envelope"></i> info@pawcare.co.uk</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p data-i18n="footer_copy">&copy; 2025 PawCare Veterinary Clinic. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

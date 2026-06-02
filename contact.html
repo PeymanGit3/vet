@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawCare - Contact & Appointment</title>
+    <link rel="stylesheet" href="vet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css" />
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <div class="logo">
+            <span class="logo-icon">🐾</span>
+            <span class="logo-text"><a href="index.html">PawCare</a></span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Open Menu">&#9776;</button>
+        <nav class="main-nav" id="mainNav">
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="services.html"><i class="fa-solid fa-user-doctor"></i> <span data-i18n="nav_services">Services</span></a></li>
+                <li><a href="shop.html"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="nav_shop">Shop</span></a></li>
+                <li><a href="contact.html" class="active"><i class="fa-solid fa-square-phone"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+                <li><a href="login.html" data-i18n="nav_login">Log in</a></li>
+                <li><a href="register.html" class="btn btn-primary" data-i18n="nav_signup">Sign up</a></li>
+                <li class="lang-dropdown">
+                    <button class="lang-current" id="langToggle">🌐 EN ▾</button>
+                    <ul class="lang-menu" id="langMenu">
+                        <li><button class="lang-option" data-lang="en">🇬🇧 English</button></li>
+                        <li><button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button></li>
+                        <li><button class="lang-option" data-lang="ge">🇬🇪 ქართული</button></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="section-tag" data-i18n="contact_tag">Get in Touch</p>
+                <h1 data-i18n="contact_title">Contact</h1>
+                <p data-i18n="contact_subtitle">Fill out our form to book an appointment or get information.</p>
+            </div>
+        </section>
+
+        <section class="contact-section section-pad">
+            <div class="container">
+                <div class="contact-grid">
+
+                    <div class="contact-info">
+                        <h2 data-i18n="contact_info_title">Contact <span class="accent">Information</span></h2>
+                        <p data-i18n="contact_info_desc">You can reach us through the channels below or fill out the appointment form directly.</p>
+
+                        <div class="info-cards">
+                            <div class="info-card">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4 data-i18n="contact_address_title">Address</h4>
+                                    <p>14 Baker Street<br>London, UK</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h4 data-i18n="contact_phone_title">Phone</h4>
+                                    <p>+44 20 1234 5678<br>+44 20 8765 4321</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4 data-i18n="contact_email_title">Email</h4>
+                                    <p>info@pawcare.co.uk<br>appointment@pawcare.co.uk</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <h4 data-i18n="contact_hours_title">Working Hours</h4>
+                                    <p data-i18n="contact_hours_desc">Mon–Fri: 08:00–20:00<br>Saturday: 09:00–18:00<br>Sunday: Emergency (24/7)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-box">
+                        <h2 data-i18n="form_title">Book an <span class="accent">Appointment</span></h2>
+                        <p data-i18n="form_desc">Fill out the form and we will get back to you as soon as possible.</p>
+
+                        <div id="formSuccess" class="form-success" style="display:none;">
+                            <span>✅</span>
+                            <p data-i18n="form_success">Your appointment request has been received! We will call you shortly.</p>
+                        </div>
+
+                        <form id="appointmentForm" class="appointment-form" novalidate>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="ownerName" data-i18n="form_fullname">Full Name *</label>
+                                    <input
+                                        type="text"
+                                        id="ownerName"
+                                        name="ownerName"
+                                        placeholder="e.g. Emily Johnson"
+                                        required
+                                        minlength="3"
+                                        maxlength="60"
+                                        autocomplete="name"
+                                    >
+                                    <span class="form-error" id="ownerNameError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" data-i18n="form_phone">Phone *</label>
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        name="phone"
+                                        placeholder="07911123456"
+                                        required
+                                        pattern="[0-9]{10,11}"
+                                        autocomplete="tel"
+                                    >
+                                    <span class="form-error" id="phoneError"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" data-i18n="form_email">Email</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    autocomplete="email"
+                                    title="Please enter a valid email address (e.g., user@example.com)"
+                                    required
+                                >
+                                <span class="form-error" id="emailError"></span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="petName" data-i18n="form_petname">Pet's Name *</label>
+                                    <input
+                                        type="text"
+                                        id="petName"
+                                        name="petName"
+                                        placeholder="e.g. Buddy"
+                                        required
+                                        maxlength="30"
+                                    >
+                                    <span class="form-error" id="petNameError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="petType" data-i18n="form_pettype">Pet Type *</label>
+                                    <select id="petType" name="petType" required>
+                                        <option value="" data-i18n="form_select">Select...</option>
+                                        <option value="dog" data-i18n="form_dog">Dog</option>
+                                        <option value="cat" data-i18n="form_cat">Cat</option>
+                                        <option value="bird" data-i18n="form_bird">Bird</option>
+                                        <option value="rabbit" data-i18n="form_rabbit">Rabbit</option>
+                                        <option value="other" data-i18n="form_other">Other</option>
+                                    </select>
+                                    <span class="form-error" id="petTypeError"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="service" data-i18n="form_service">Service Type *</label>
+                                    <select id="service" name="service" required>
+                                        <option value="" data-i18n="form_select">Select...</option>
+                                        <option value="General Examination" data-i18n="form_svc1">General Examination</option>
+                                        <option value="Vaccination" data-i18n="form_svc2">Vaccination</option>
+                                        <option value="Laboratory" data-i18n="form_svc3">Laboratory</option>
+                                        <option value="Surgery" data-i18n="form_svc4">Surgery</option>
+                                        <option value="Grooming" data-i18n="form_svc5">Grooming</option>
+                                        <option value="Emergency" data-i18n="form_svc6">Emergency</option>
+                                    </select>
+                                    <span class="form-error" id="serviceError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="appointmentDate" data-i18n="form_date">Preferred Date</label>
+                                    <input
+                                        type="date"
+                                        id="appointmentDate"
+                                        name="appointmentDate"
+                                        min=""
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <fieldset class="form-group">
+                                <legend data-i18n="form_gender">Gender</legend>
+                                <div class="onediv">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="gender_disi" id="gender_disi">
+                                        <span class="checkmark"></span>
+                                        <span data-i18n="form_female">Female</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="gender_erkek" id="gender_erkek">
+                                        <span class="checkmark"></span>
+                                        <span data-i18n="form_male">Male</span>
+                                    </label>
+                                </div>
+
+                                <span class="form-error" id="genderError"></span>
+                            </fieldset>
+
+                            <div class="form-group">
+                                <label for="message" data-i18n="form_message">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="You can write your pet's complaints or special condition here..."
+                                    rows="4"
+                                    maxlength="500"
+                                ></textarea>
+                                <small class="char-count"><span id="charCount">0</span>/500</small>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="consent" name="consent">
+                                    <span class="checkmark"></span>
+                                    <span data-i18n="form_consent">I agree to the processing of my personal data under the <a href="#">Privacy Policy</a>. *</span>
+                                </label>
+                                <span class="form-error" id="consentError"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                                <span class="btn-text" data-i18n="form_submit">Request Appointment</span>
+                                <span class="btn-spinner" style="display:none;">⏳</span>
+                            </button>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="map-placeholder">
+                <div class="map-overlay-content">
+                    <span><i class="fa-solid fa-location-dot"></i></span>
+                    <p>14 Baker Street, London, UK</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-primary" data-i18n="map_btn">Open in Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text"><a href="index.html">PawCare</a></span>
+                <p data-i18n="footer_brand">The best care for your pets.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_pages">Pages</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4 data-i18n="footer_contact">Contact</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 14 Baker Street, London, UK</p>
+                <p><i class="fa-solid fa-phone"></i> +44 20 1234 5678</p>
+                <p><i class="fa-solid fa-envelope"></i> info@pawcare.co.uk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">&copy; 2025 PawCare Veterinary Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
